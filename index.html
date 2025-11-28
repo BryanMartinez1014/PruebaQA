@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tienda ElectroPlus — Electrodomésticos de calidad</title>
+  <meta name="description" content="Tienda de electrodomésticos: refrigeradoras, lavadoras, televisores, cocinas, microondas, aspiradoras y más. Envíos rápidos y productos garantizados.">
+
+  <style>
+    body { font-family: Arial, sans-serif; margin: 0; padding: 0; background: #f5f5f5; color: #333; }
+    header { background: #0d6efd; color: #fff; padding: 30px; text-align: center; }
+    header h1 { margin: 0; font-size: 2.3rem; }
+    nav { background: white; padding: 12px; text-align: center; box-shadow: 0 2px 5px rgba(0,0,0,0.1); position: sticky; top: 0; z-index: 10; }
+    nav a { margin: 0 18px; text-decoration: none; color: #0d6efd; font-weight: bold; }
+    .container { max-width: 1100px; margin: auto; padding: 25px; }
+    h2 { color: #0d6efd; }
+
+    /* Grid de productos */
+    .products { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 25px; }
+    .card { background: white; padding: 15px; border-radius: 10px; box-shadow: 0 2px 7px rgba(0,0,0,0.1); transition: 0.2s; }
+    .card:hover { transform: translateY(-4px); }
+    .card img { width: 100%; border-radius: 8px; }
+    .card h3 { margin: 10px 0; }
+    .price { font-size: 1.2rem; font-weight: bold; color: #198754; }
+
+    footer { background: #0d6efd; color: white; text-align: center; padding: 25px; margin-top: 40px; }
+
+    /* Páginas internas */
+    .box { background: white; padding: 20px; border-radius: 10px; box-shadow: 0 2px 7px rgba(0,0,0,0.1); }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Tienda ElectroPlus</h1>
+    <p>Electrodomésticos de alta calidad para tu hogar</p>
+  </header>
+
+  <nav>
+    <a href="#inicio">Inicio</a>
+    <a href="#productos">Productos</a>
+    <a href="#politicas">Políticas</a>
+    <a href="#contacto">Contacto</a>
+  </nav>
+
+  <section id="inicio" class="container">
+    <h2>Bienvenido</h2>
+    <p>Somos una tienda de electrodomésticos enfocada en ofrecer productos confiables, con garantía y precios justos. Ideal para pruebas y verificación en Google Ads.</p>
+  </section>
+
+  <section id="productos" class="container">
+    <h2>Catálogo de Productos</h2>
+    <div class="products">
+      <div class="card">
+        <img src="https://via.placeholder.com/300x200" alt="Refrigeradora" />
+        <h3>Refrigeradora LG 260L</h3>
+        <p>Modelo eficiente en consumo energético.</p>
+        <p class="price">$499</p>
+      </div>
+
+      <div class="card">
+        <img src="https://via.placeholder.com/300x200" alt="Lavadora" />
+        <h3>Lavadora Samsung 16kg</h3>
+        <p>Lavado inteligente y silencioso.</p>
+        <p class="price">$599</p>
+      </div>
+
+      <div class="card">
+        <img src="https://via.placeholder.com/300x200" alt="Televisor" />
+        <h3>Televisor Smart 55" 4K</h3>
+        <p>Imágenes más nítidas y colores reales.</p>
+        <p class="price">$699</p>
+      </div>
+
+      <div class="card">
+        <img src="https://via.placeholder.com/300x200" alt="Microondas" />
+        <h3>Microondas Panasonic 1200W</h3>
+        <p>Rápido, compacto y duradero.</p>
+        <p class="price">$149</p>
+      </div>
+
+      <div class="card">
+        <img src="https://via.placeholder.com/300x200" alt="Aspiradora" />
+        <h3>Aspiradora Xiaomi MiVac</h3>
+        <p>Aspirado profundo y silencioso.</p>
+        <p class="price">$199</p>
+      </div>
+
+      <div class="card">
+        <img src="https://via.placeholder.com/300x200" alt="Cocina" />
+        <h3>Cocina Indurama 4 hornillas</h3>
+        <p>Acabado inoxidable y encendido eléctrico.</p>
+        <p class="price">$349</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="politicas" class="container box">
+    <h2>Políticas</h2>
+    <h3>Política de Privacidad</h3>
+    <p>No recopilamos datos sensibles. Esta página es únicamente para pruebas de Google Ads.</p>
+
+    <h3>Términos y Condiciones</h3>
+    <p>Todos los productos mostrados son meramente demostrativos. No realizamos ventas reales.</p>
+
+    <h3>Política de Reembolsos</h3>
+    <p>Al ser un sitio de prueba, no se procesan compras ni reembolsos.</p>
+  </section>
+
+  <section id="contacto" class="container box">
+    <h2>Contacto</h2>
+    <p>Email: contacto@electroplus.com</p>
+    <p>Teléfono: +593 99 000 0000</p>
+    <p>Dirección: Quito, Ecuador</p>
+  </section>
+
+  <footer>
+    <p>© 2025 Tienda ElectroPlus — Página diseñada para pruebas de Google Ads</p>
+  </footer>
+
+  <!-- Google Ads Tag (reemplaza AW-XXXXXXX con tu ID real) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=AW-XXXXXXX"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    gtag('config', 'AW-XXXXXXX');
+  </script>
+
+</body>
+</html>
